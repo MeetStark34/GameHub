@@ -1,0 +1,707 @@
+{
+  "summary": {
+    "label": "2026-11-04_qwen3.5-4b_mcp",
+    "date": "2026-11-04T09:00:17.979Z",
+    "model": "qwen3.5:4b",
+    "provider": "ollama",
+    "tools": true,
+    "temperature": 0.7,
+    "think": false,
+    "tasks": 12,
+    "runs": 3,
+    "attempts": 36,
+    "correct": 36,
+    "failures": 0,
+    "accuracyPct": 100,
+    "accuracyPerRunPct": [
+      100,
+      100,
+      100
+    ],
+    "accuracyMeanPct": 100,
+    "accuracySdPct": 0,
+    "latencyMeanSeconds": 2.3,
+    "latencySdSeconds": 0.4,
+    "promptTokensMean": 2685,
+    "outputTokensMean": 37,
+    "expectedToolRatePct": 86.1,
+    "noToolCallPct": 0,
+    "perTask": [
+      {
+        "task": "xp",
+        "question": "What is my current XP?",
+        "expected": "6598",
+        "correct": 3,
+        "runs": 3,
+        "meanSeconds": 2.5
+      },
+      {
+        "task": "rank",
+        "question": "What is my current player rank?",
+        "expected": "Amateur III",
+        "correct": 3,
+        "runs": 3,
+        "meanSeconds": 2
+      },
+      {
+        "task": "best_streak",
+        "question": "What is the longest daily streak I have ever had?",
+        "expected": "7",
+        "correct": 3,
+        "runs": 3,
+        "meanSeconds": 2.4
+      },
+      {
+        "task": "current_streak",
+        "question": "How many days long is my current streak?",
+        "expected": "7",
+        "correct": 3,
+        "runs": 3,
+        "meanSeconds": 2.4
+      },
+      {
+        "task": "true_player_days",
+        "question": "On how many days have I completed all 8 games of the Daily Set?",
+        "expected": "6",
+        "correct": 3,
+        "runs": 3,
+        "meanSeconds": 2
+      },
+      {
+        "task": "total_games",
+        "question": "How many games have I completed in total?",
+        "expected": "57",
+        "correct": 3,
+        "runs": 3,
+        "meanSeconds": 1.8
+      },
+      {
+        "task": "achievements",
+        "question": "How many achievements have I unlocked?",
+        "expected": "11",
+        "correct": 3,
+        "runs": 3,
+        "meanSeconds": 2.4
+      },
+      {
+        "task": "daily_done",
+        "question": "How many of today's Daily Set games have I completed?",
+        "expected": "3",
+        "correct": 3,
+        "runs": 3,
+        "meanSeconds": 2
+      },
+      {
+        "task": "most_played",
+        "question": "Which game have I played the most?",
+        "expected": "Queens",
+        "correct": 3,
+        "runs": 3,
+        "meanSeconds": 2.2
+      },
+      {
+        "task": "fastest_avg",
+        "question": "Which game do I finish fastest on average, in seconds?",
+        "expected": "Zip",
+        "correct": 3,
+        "runs": 3,
+        "meanSeconds": 2.4
+      },
+      {
+        "task": "fastest_single",
+        "question": "In which game did I set my single fastest completion time?",
+        "expected": "Zip",
+        "correct": 3,
+        "runs": 3,
+        "meanSeconds": 2.8
+      },
+      {
+        "task": "lowest_score",
+        "question": "Which game has my lowest average score?",
+        "expected": "Pinpoint",
+        "correct": 3,
+        "runs": 3,
+        "meanSeconds": 2.5
+      }
+    ]
+  },
+  "rows": [
+    {
+      "task": "xp",
+      "run": 1,
+      "question": "What is my current XP?",
+      "expected": "6598",
+      "answer": "Your current XP is 6598. You're an Amateur III and need 402 more XP to reach Pro I.",
+      "correct": true,
+      "tools": [
+        "get_player_stats"
+      ],
+      "usedExpectedTool": true,
+      "ms": 2572,
+      "promptTokens": 2454,
+      "outputTokens": 44,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-00-22-117Z-79ke.json"
+    },
+    {
+      "task": "rank",
+      "run": 1,
+      "question": "What is my current player rank?",
+      "expected": "Amateur III",
+      "answer": "Your current player rank is Amateur III.",
+      "correct": true,
+      "tools": [
+        "get_player_stats"
+      ],
+      "usedExpectedTool": true,
+      "ms": 1652,
+      "promptTokens": 2456,
+      "outputTokens": 24,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-00-24-691Z-vwm3.json"
+    },
+    {
+      "task": "best_streak",
+      "run": 1,
+      "question": "What is the longest daily streak I have ever had?",
+      "expected": "7",
+      "answer": "Your longest daily streak is 7 days for the normal streak, and you are currently on that same length. Your True Player streak is also at its best of 6 days, though it's currently at risk.",
+      "correct": true,
+      "tools": [
+        "get_streaks"
+      ],
+      "usedExpectedTool": true,
+      "ms": 2875,
+      "promptTokens": 2425,
+      "outputTokens": 60,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-00-26-345Z-7knq.json"
+    },
+    {
+      "task": "current_streak",
+      "run": 1,
+      "question": "How many days long is my current streak?",
+      "expected": "7",
+      "answer": "Your normal streak is 7 days long. Your True Player streak is 6 days and at risk today.",
+      "correct": true,
+      "tools": [
+        "get_streaks"
+      ],
+      "usedExpectedTool": true,
+      "ms": 2139,
+      "promptTokens": 2421,
+      "outputTokens": 39,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-00-29-222Z-p48y.json"
+    },
+    {
+      "task": "true_player_days",
+      "run": 1,
+      "question": "On how many days have I completed all 8 games of the Daily Set?",
+      "expected": "6",
+      "answer": "You have completed all 8 games of the Daily Set on 6 days.",
+      "correct": true,
+      "tools": [
+        "get_player_stats"
+      ],
+      "usedExpectedTool": true,
+      "ms": 1999,
+      "promptTokens": 2474,
+      "outputTokens": 32,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-00-31-364Z-m0tg.json"
+    },
+    {
+      "task": "total_games",
+      "run": 1,
+      "question": "How many games have I completed in total?",
+      "expected": "57",
+      "answer": "You have completed a total of 57 games.",
+      "correct": true,
+      "tools": [
+        "get_player_stats"
+      ],
+      "usedExpectedTool": true,
+      "ms": 1843,
+      "promptTokens": 2460,
+      "outputTokens": 27,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-00-33-366Z-irzs.json"
+    },
+    {
+      "task": "achievements",
+      "run": 1,
+      "question": "How many achievements have I unlocked?",
+      "expected": "11",
+      "answer": "You have unlocked 11 out of 47 achievements.",
+      "correct": true,
+      "tools": [
+        "get_achievements"
+      ],
+      "usedExpectedTool": true,
+      "ms": 2400,
+      "promptTokens": 2620,
+      "outputTokens": 42,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-00-35-214Z-mr6s.json"
+    },
+    {
+      "task": "daily_done",
+      "run": 1,
+      "question": "How many of today's Daily Set games have I completed?",
+      "expected": "3",
+      "answer": "You have completed 3 of today's 8 Daily Set games.",
+      "correct": true,
+      "tools": [
+        "get_daily_set_status"
+      ],
+      "usedExpectedTool": true,
+      "ms": 2024,
+      "promptTokens": 2569,
+      "outputTokens": 31,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-00-37-616Z-ylpl.json"
+    },
+    {
+      "task": "most_played",
+      "run": 1,
+      "question": "Which game have I played the most?",
+      "expected": "Queens",
+      "answer": "You've played Queens the most with 13 completions.",
+      "correct": true,
+      "tools": [
+        "analyze_player_performance"
+      ],
+      "usedExpectedTool": true,
+      "ms": 2205,
+      "promptTokens": 2926,
+      "outputTokens": 30,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-00-39-642Z-rffq.json"
+    },
+    {
+      "task": "fastest_avg",
+      "run": 1,
+      "question": "Which game do I finish fastest on average, in seconds?",
+      "expected": "Zip",
+      "answer": "You finish Zip fastest on average, at 47.4 seconds per game.",
+      "correct": true,
+      "tools": [
+        "analyze_player_performance"
+      ],
+      "usedExpectedTool": false,
+      "ms": 2318,
+      "promptTokens": 2934,
+      "outputTokens": 34,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-00-41-850Z-ouon.json"
+    },
+    {
+      "task": "fastest_single",
+      "run": 1,
+      "question": "In which game did I set my single fastest completion time?",
+      "expected": "Zip",
+      "answer": "Your single fastest completion time was in Zip at 20 seconds.",
+      "correct": true,
+      "tools": [
+        "analyze_player_performance",
+        "get_game_performance"
+      ],
+      "usedExpectedTool": true,
+      "ms": 3366,
+      "promptTokens": 4804,
+      "outputTokens": 58,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-00-44-170Z-7n43.json"
+    },
+    {
+      "task": "lowest_score",
+      "run": 1,
+      "question": "Which game has my lowest average score?",
+      "expected": "Pinpoint",
+      "answer": "Pinpoint has your lowest average score at 813.2.",
+      "correct": true,
+      "tools": [
+        "analyze_player_performance"
+      ],
+      "usedExpectedTool": true,
+      "ms": 2288,
+      "promptTokens": 2926,
+      "outputTokens": 32,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-00-47-538Z-m3p3.json"
+    },
+    {
+      "task": "xp",
+      "run": 2,
+      "question": "What is my current XP?",
+      "expected": "6598",
+      "answer": "Your current XP is 6,598. You're an Amateur III with 402 XP needed to reach Pro I.",
+      "correct": true,
+      "tools": [
+        "get_player_stats"
+      ],
+      "usedExpectedTool": true,
+      "ms": 2313,
+      "promptTokens": 2454,
+      "outputTokens": 44,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-00-49-828Z-591o.json"
+    },
+    {
+      "task": "rank",
+      "run": 2,
+      "question": "What is my current player rank?",
+      "expected": "Amateur III",
+      "answer": "Your current rank is Amateur III. You need 402 more XP to reach Pro I.",
+      "correct": true,
+      "tools": [
+        "get_player_stats"
+      ],
+      "usedExpectedTool": true,
+      "ms": 2059,
+      "promptTokens": 2456,
+      "outputTokens": 36,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-00-52-143Z-dfmb.json"
+    },
+    {
+      "task": "best_streak",
+      "run": 2,
+      "question": "What is the longest daily streak I have ever had?",
+      "expected": "7",
+      "answer": "Your longest daily streak is 7 days. You currently have a 7-day normal streak that's active, and a 6-day True Player streak that's at risk.",
+      "correct": true,
+      "tools": [
+        "get_streaks"
+      ],
+      "usedExpectedTool": true,
+      "ms": 2686,
+      "promptTokens": 2425,
+      "outputTokens": 52,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-00-54-206Z-azas.json"
+    },
+    {
+      "task": "current_streak",
+      "run": 2,
+      "question": "How many days long is my current streak?",
+      "expected": "7",
+      "answer": "Your normal streak is 7 days long, and your True Player streak is 6 days. Your normal streak is active, but your True Player streak is at risk since you haven't completed all 8 Daily Set games today yet.",
+      "correct": true,
+      "tools": [
+        "get_streaks"
+      ],
+      "usedExpectedTool": true,
+      "ms": 3082,
+      "promptTokens": 2421,
+      "outputTokens": 64,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-00-56-896Z-tdrq.json"
+    },
+    {
+      "task": "true_player_days",
+      "run": 2,
+      "question": "On how many days have I completed all 8 games of the Daily Set?",
+      "expected": "6",
+      "answer": "You have completed all 8 games of the Daily Set on 6 days.",
+      "correct": true,
+      "tools": [
+        "get_player_stats"
+      ],
+      "usedExpectedTool": true,
+      "ms": 1973,
+      "promptTokens": 2474,
+      "outputTokens": 32,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-00-59-980Z-e0at.json"
+    },
+    {
+      "task": "total_games",
+      "run": 2,
+      "question": "How many games have I completed in total?",
+      "expected": "57",
+      "answer": "You have completed 57 games in total.",
+      "correct": true,
+      "tools": [
+        "get_player_stats"
+      ],
+      "usedExpectedTool": true,
+      "ms": 1768,
+      "promptTokens": 2460,
+      "outputTokens": 26,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-01-01-955Z-nwdb.json"
+    },
+    {
+      "task": "achievements",
+      "run": 2,
+      "question": "How many achievements have I unlocked?",
+      "expected": "11",
+      "answer": "You have unlocked 11 out of 47 achievements.",
+      "correct": true,
+      "tools": [
+        "get_achievements"
+      ],
+      "usedExpectedTool": true,
+      "ms": 2414,
+      "promptTokens": 2620,
+      "outputTokens": 42,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-01-03-726Z-auf4.json"
+    },
+    {
+      "task": "daily_done",
+      "run": 2,
+      "question": "How many of today's Daily Set games have I completed?",
+      "expected": "3",
+      "answer": "You have completed 3 of today's Daily Set games.",
+      "correct": true,
+      "tools": [
+        "get_daily_set_status"
+      ],
+      "usedExpectedTool": true,
+      "ms": 1947,
+      "promptTokens": 2569,
+      "outputTokens": 29,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-01-06-142Z-ajbp.json"
+    },
+    {
+      "task": "most_played",
+      "run": 2,
+      "question": "Which game have I played the most?",
+      "expected": "Queens",
+      "answer": "You've played Queens the most, with 13 completions.",
+      "correct": true,
+      "tools": [
+        "analyze_player_performance"
+      ],
+      "usedExpectedTool": true,
+      "ms": 2342,
+      "promptTokens": 2926,
+      "outputTokens": 31,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-01-08-092Z-lxdd.json"
+    },
+    {
+      "task": "fastest_avg",
+      "run": 2,
+      "question": "Which game do I finish fastest on average, in seconds?",
+      "expected": "Zip",
+      "answer": "You finish **Zip** fastest on average, at about **47.4 seconds**.",
+      "correct": true,
+      "tools": [
+        "analyze_player_performance"
+      ],
+      "usedExpectedTool": false,
+      "ms": 2536,
+      "promptTokens": 2934,
+      "outputTokens": 35,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-01-10-437Z-f2lv.json"
+    },
+    {
+      "task": "fastest_single",
+      "run": 2,
+      "question": "In which game did I set my single fastest completion time?",
+      "expected": "Zip",
+      "answer": "You set your single fastest completion time in Zip, with a best time of 20 seconds.",
+      "correct": true,
+      "tools": [
+        "analyze_player_performance"
+      ],
+      "usedExpectedTool": false,
+      "ms": 2593,
+      "promptTokens": 2934,
+      "outputTokens": 37,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-01-12-977Z-tcvn.json"
+    },
+    {
+      "task": "lowest_score",
+      "run": 2,
+      "question": "Which game has my lowest average score?",
+      "expected": "Pinpoint",
+      "answer": "Your weakest game by average score is Pinpoint at 813.2.",
+      "correct": true,
+      "tools": [
+        "analyze_player_performance"
+      ],
+      "usedExpectedTool": true,
+      "ms": 2513,
+      "promptTokens": 2926,
+      "outputTokens": 34,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-01-15-573Z-efgt.json"
+    },
+    {
+      "task": "xp",
+      "run": 3,
+      "question": "What is my current XP?",
+      "expected": "6598",
+      "answer": "Your current XP is 6598. You're at Amateur III, level 9, with 402 XP needed for the next rank (Pro I).",
+      "correct": true,
+      "tools": [
+        "get_player_stats"
+      ],
+      "usedExpectedTool": true,
+      "ms": 2591,
+      "promptTokens": 2454,
+      "outputTokens": 51,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-01-18-090Z-8i5a.json"
+    },
+    {
+      "task": "rank",
+      "run": 3,
+      "question": "What is my current player rank?",
+      "expected": "Amateur III",
+      "answer": "Your current player rank is Amateur III. You have 6,598 XP and need 402 more to reach Pro I.",
+      "correct": true,
+      "tools": [
+        "get_player_stats"
+      ],
+      "usedExpectedTool": true,
+      "ms": 2359,
+      "promptTokens": 2456,
+      "outputTokens": 45,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-01-20-684Z-sglf.json"
+    },
+    {
+      "task": "best_streak",
+      "run": 3,
+      "question": "What is the longest daily streak I have ever had?",
+      "expected": "7",
+      "answer": "Your longest daily streak is 7 days.",
+      "correct": true,
+      "tools": [
+        "get_streaks"
+      ],
+      "usedExpectedTool": true,
+      "ms": 1740,
+      "promptTokens": 2425,
+      "outputTokens": 26,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-01-23-052Z-vpvs.json"
+    },
+    {
+      "task": "current_streak",
+      "run": 3,
+      "question": "How many days long is my current streak?",
+      "expected": "7",
+      "answer": "Your normal streak is 7 days long, and your True Player streak is 6 days.",
+      "correct": true,
+      "tools": [
+        "get_streaks"
+      ],
+      "usedExpectedTool": true,
+      "ms": 2042,
+      "promptTokens": 2421,
+      "outputTokens": 36,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-01-24-795Z-qclv.json"
+    },
+    {
+      "task": "true_player_days",
+      "run": 3,
+      "question": "On how many days have I completed all 8 games of the Daily Set?",
+      "expected": "6",
+      "answer": "You have completed all 8 games of the Daily Set on 6 days.",
+      "correct": true,
+      "tools": [
+        "get_player_stats"
+      ],
+      "usedExpectedTool": true,
+      "ms": 1948,
+      "promptTokens": 2474,
+      "outputTokens": 32,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-01-26-839Z-9qi1.json"
+    },
+    {
+      "task": "total_games",
+      "run": 3,
+      "question": "How many games have I completed in total?",
+      "expected": "57",
+      "answer": "You have completed 57 games in total.",
+      "correct": true,
+      "tools": [
+        "get_player_stats"
+      ],
+      "usedExpectedTool": true,
+      "ms": 1798,
+      "promptTokens": 2460,
+      "outputTokens": 26,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-01-28-790Z-0jud.json"
+    },
+    {
+      "task": "achievements",
+      "run": 3,
+      "question": "How many achievements have I unlocked?",
+      "expected": "11",
+      "answer": "You have unlocked 11 out of 47 achievements.",
+      "correct": true,
+      "tools": [
+        "get_achievements"
+      ],
+      "usedExpectedTool": true,
+      "ms": 2393,
+      "promptTokens": 2620,
+      "outputTokens": 42,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-01-30-597Z-efpy.json"
+    },
+    {
+      "task": "daily_done",
+      "run": 3,
+      "question": "How many of today's Daily Set games have I completed?",
+      "expected": "3",
+      "answer": "You have completed 3 of today's Daily Set games.",
+      "correct": true,
+      "tools": [
+        "get_daily_set_status"
+      ],
+      "usedExpectedTool": true,
+      "ms": 1957,
+      "promptTokens": 2569,
+      "outputTokens": 29,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-01-32-993Z-cnw1.json"
+    },
+    {
+      "task": "most_played",
+      "run": 3,
+      "question": "Which game have I played the most?",
+      "expected": "Queens",
+      "answer": "You've played Queens the most with 13 completions.",
+      "correct": true,
+      "tools": [
+        "analyze_player_performance"
+      ],
+      "usedExpectedTool": true,
+      "ms": 2191,
+      "promptTokens": 2926,
+      "outputTokens": 30,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-01-34-954Z-ytnj.json"
+    },
+    {
+      "task": "fastest_avg",
+      "run": 3,
+      "question": "Which game do I finish fastest on average, in seconds?",
+      "expected": "Zip",
+      "answer": "You finish Zip fastest on average, at about 47.4 seconds.",
+      "correct": true,
+      "tools": [
+        "analyze_player_performance"
+      ],
+      "usedExpectedTool": false,
+      "ms": 2322,
+      "promptTokens": 2934,
+      "outputTokens": 33,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-01-37-150Z-o5m1.json"
+    },
+    {
+      "task": "fastest_single",
+      "run": 3,
+      "question": "In which game did I set my single fastest completion time?",
+      "expected": "Zip",
+      "answer": "You set your single fastest completion time in Zip, with a best of 20 seconds.",
+      "correct": true,
+      "tools": [
+        "analyze_player_performance"
+      ],
+      "usedExpectedTool": false,
+      "ms": 2409,
+      "promptTokens": 2934,
+      "outputTokens": 36,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-01-39-474Z-efgm.json"
+    },
+    {
+      "task": "lowest_score",
+      "run": 3,
+      "question": "Which game has my lowest average score?",
+      "expected": "Pinpoint",
+      "answer": "Your weakest game by average score is Pinpoint at 813.2, with Zip being your strongest at 1000.",
+      "correct": true,
+      "tools": [
+        "analyze_player_performance"
+      ],
+      "usedExpectedTool": true,
+      "ms": 2784,
+      "promptTokens": 2926,
+      "outputTokens": 46,
+      "trace": "ai/traces/benchmark/2026-11-04_qwen3.5-4b_mcp/2026-11-04T09-01-41-886Z-4k2w.json"
+    }
+  ]
+}
